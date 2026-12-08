@@ -6,9 +6,6 @@
 # By considering the terms in the Fibonacci sequence whose values
 # do not exceed 4 million, find the sum of the even-valued terms.
 
-# Formula: f(n) = f(n - 1) + f(n - 2) 
-# Every 3rd term is even
-
 def fibonacci():
 	total = 0
 	x, y = 1, 2
